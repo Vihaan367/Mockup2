@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+  color: #1f3d36;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.logo {
+color: rgba(36, 99, 94, 1);
+font-weight: 700;
+font-style: Bold;
+font-size: 40px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin-top: 10px;
+}
+
+.homeNav {
+  color: rgba(36, 99, 94, 1);
+  margin-left: 900px;
+  
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #1f3d36;
+  font-weight: 500;
+}
+
+.login-btn {
+  padding: 8px 16px;
+  background-color: #1f3d36;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.hero {
+  position: relative;
+  background-image: url('image1.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 5%;
+}
+
+.hero-overlay {
+  background-color: rgba(255, 255, 255, 0.7);
+  padding: 40px;
+  border-radius: 20px;
+  max-width: 450px;
+}
+
+.hero-overlay h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1f3d36;
+}
+
+.hero-overlay p {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.hero-overlay button {
+  padding: 10px 20px;
+  background-color: #1f3d36;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.services {
+  padding: 60px 5%;
+  background-color: #fff;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #1f3d36;
+}
+
+.card {
+  display: flex;
+  background-color: white;
+  border-radius: 16px;
+  overflow: hidden;
+  margin: 20px auto;
+  max-width: 900px;
+  box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 300px;
+    height: 200px;
+    object-fit: cover;
+  border-top-left-radius: 16px;
+  border-bottom-left-radius: 16px;
+}
+
+.img3 {
+  width: 300px;
+}
+
+
+.card-text {
+  padding: 20px;
+  text-align: left;
+}
+
+.card-text h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #1f3d36;
+}
+
+.card-text p {
+  font-size: 14px;
+  color: #333;
+}
+
+footer {
+  background-color: #1f3d36;
+  color: white;
+  text-align: center;
+  padding: 16px 0;
+  font-size: 14px;
+}
